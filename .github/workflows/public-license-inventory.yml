@@ -1,0 +1,24 @@
+name: Public license inventory
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  public-license-inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Test inventory checks
+        run: node --test test/public-license-audit.test.mjs
+      - name: Review public root licenses and npm declarations
+        run: node scripts/public-license-audit.mjs
