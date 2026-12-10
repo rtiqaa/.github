@@ -27,6 +27,8 @@ Our work is guided by a commitment to educational opportunity, inclusive design,
 
 We welcome constructive feedback and contributions to our public projects. Please follow each repository's contribution guidelines and report security concerns privately according to its security policy.
 
+Public policies: [Licensing](https://github.com/rtiqaa/.github/blob/main/docs/PUBLIC_LICENSING.md) · [Brand use](https://github.com/rtiqaa/.github/blob/main/docs/BRAND_USE.md) · [Contribution rights](https://github.com/rtiqaa/.github/blob/main/docs/CONTRIBUTION_RIGHTS.md).
+
 ## Sponsorship and collaboration
 
 We welcome conversations with individuals, educational institutions and organizations interested in supporting accessible education and eligible open-source development. Sponsorship and fiscal hosting are subject to eligibility, applicable requirements and formal approval. No existing funding or fiscal-hosting arrangement is implied.
@@ -54,6 +56,8 @@ We welcome conversations with individuals, educational institutions and organiza
 [رتقاء العالمية — Rtiqa Global](https://github.com/rtiqaa/rtiqa-global) مشروع تعليمي للأندرويد يعتمد على Kotlin وJetpack Compose. يخضع مستودعه العام إلى [ترخيص Apache 2.0](https://github.com/rtiqaa/rtiqa-global/blob/main/LICENSE)، وهو قيد التطوير النشط. ويخص هذا الترخيص المستودع المذكور، ولا يمتد إلى جميع منتجات رتقاء أو علاماتها التجارية.
 
 نرحب بالملاحظات البنّاءة والمساهمات في مشاريعنا العامة، وفق إرشادات المساهمة الخاصة بكل مستودع، مع الإبلاغ عن الثغرات الأمنية بشكل خاص وفق سياسة الأمان المعمول بها.
+
+السياسات العامة: [التراخيص](https://github.com/rtiqaa/.github/blob/main/docs/PUBLIC_LICENSING.md) · [الهوية](https://github.com/rtiqaa/.github/blob/main/docs/BRAND_USE.md) · [حقوق المساهمات](https://github.com/rtiqaa/.github/blob/main/docs/CONTRIBUTION_RIGHTS.md).
 
 ## الرعاية والتعاون
 

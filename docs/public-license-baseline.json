@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-10",
+  "scope": "Public GitHub repositories; root notices and declared npm metadata only; not legal clearance.",
+  "repositories": [
+    {
+      "repository": "rtiqaa/.github",
+      "branch": "main",
+      "observedCommit": "ce362a3ffec554b2c57450eb3efd1c61b0852e40",
+      "rootNotices": [],
+      "rootLicense": null
+    },
+    {
+      "repository": "rtiqaa/rtiqa",
+      "branch": "main",
+      "observedCommit": "d68566c77354a1b92c7508f1df514a457ebeb17e",
+      "rootNotices": [
+        {
+          "name": "LICENSE",
+          "sha": "d5b36fc9ad27f6ad1254cf8531634ef19fa72a4b"
+        }
+      ],
+      "rootLicense": "MIT"
+    },
+    {
+      "repository": "rtiqaa/rtiqa-global",
+      "branch": "main",
+      "observedCommit": "49b66541d960233367b7dad4a2e55663bbb03786",
+      "rootNotices": [
+        {
+          "name": "LICENSE",
+          "sha": "4901c729383e165d7e19fe69571b49b027900b0b"
+        }
+      ],
+      "rootLicense": "Apache-2.0"
+    },
+    {
+      "repository": "rtiqaa/rtiqaa-platform",
+      "branch": "main",
+      "observedCommit": "064834b3dacb464c97eb0c679cdad580569c6e0c",
+      "rootNotices": [],
+      "rootLicense": null,
+      "npm": {
+        "observedPackageEntries": 323,
+        "observedLicenseExpressions": [
+          "0BSD",
+          "Apache-2.0",
+          "BSD-2-Clause",
+          "BSD-3-Clause",
+          "BlueOak-1.0.0",
+          "CC-BY-4.0",
+          "ISC",
+          "MIT",
+          "MIT-0",
+          "MPL-2.0"
+        ]
+      }
+    }
+  ]
+}
